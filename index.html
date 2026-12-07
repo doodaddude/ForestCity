@@ -4,14 +4,14 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Forest City | Your Everyday Guide to London, Ontario</title>
-  <meta name="description" content="Built by a Londoner, for Londoners. Live LTC buses, curbside garbage and recycling reminders, property lines and 192,750+ city trees, by-laws, Thames Valley trails, and ~250 independent shops in London, Ontario.">
+  <meta name="description" content="Built by a Londoner, for Londoners. Live LTC bus radar with glowing LED route badges, Thames Valley trails &amp; private photo Trail Log, ~250 independent local shops, curbside trash reminders, property lines, and 192,750+ city trees.">
   <meta name="theme-color" content="#e8f4e7">
 
   <!-- Open Graph & Social Sharing -->
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://doodaddude.github.io/ForestCity/">
   <meta property="og:title" content="Forest City - Your Everyday Guide to London, Ontario">
-  <meta property="og:description" content="Live LTC bus tracking, curbside garbage and recycling reminders, property boundaries, 192,750+ city trees, City by-laws, Thames Valley trails, and ~250 independent local shops.">
+  <meta property="og:description" content="Live LTC bus tracking, Thames Valley trails and Trail Log, ~250 independent shops, curbside trash reminders, property boundaries, and 192,750+ city trees.">
   <meta property="og:image" content="https://doodaddude.github.io/ForestCity/assets/app-icon-light.png">
 
   <link rel="icon" type="image/png" href="assets/favicon.png">
@@ -43,11 +43,11 @@
       <nav id="primary-nav" class="site-nav" aria-label="Primary">
         <ul class="nav-list">
           <li><a href="./" aria-current="page">Overview</a></li>
-          <li><a href="#features">Features</a></li>
-          <li><a href="#highlights">Highlights</a></li>
+          <li><a href="#deep-transit">Transit</a></li>
+          <li><a href="#deep-trails">Trails</a></li>
+          <li><a href="#deep-shop">Shop Local</a></li>
+          <li><a href="#features">More Tools</a></li>
           <li><a href="#story">Our Story</a></li>
-          <li><a href="#icons">90 Icons</a></li>
-          <li><a href="#platforms">Privacy</a></li>
         </ul>
         <a href="support.html" class="btn btn-green btn-nav">Support &amp; FAQ</a>
       </nav>
@@ -64,21 +64,13 @@
             London, Ontario &middot; iPhone &amp; iPad
           </p>
           <h1 id="main-heading" tabindex="-1">
-            Your everyday guide to <span class="accent-green">transit</span>, <span class="accent-blue">city trees</span>, and <span class="accent-orange">local life</span>.
+            Your everyday guide to <span class="accent-green">trails</span>, <span class="accent-blue">transit</span>, and <span class="accent-orange">local life</span>.
           </h1>
           <p class="hero-lead">
-            <strong>Forest City</strong> brings real-time LTC buses, curbside garbage and recycling reminders, property boundaries and 192,750+ city trees, by-laws, Thames Valley trails, and ~250 independent local shops into one fast, privacy-first app.
+            <strong>Forest City</strong> brings real-time LTC bus tracking, Thames Valley Parkway trail logs, ~250 independent local shops, curbside trash reminders, property lines, and 192,750+ city trees into one fast, privacy-first app.
           </p>
           <div class="hero-actions">
-            <a href="#features" class="btn btn-dark">
-              <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
-                <rect x="3" y="3" width="7" height="7" rx="1.5"/>
-                <rect x="14" y="3" width="7" height="7" rx="1.5"/>
-                <rect x="3" y="14" width="7" height="7" rx="1.5"/>
-                <rect x="14" y="14" width="7" height="7" rx="1.5"/>
-              </svg>
-              <span>Explore All 8 Features</span>
-            </a>
+            <a href="#deep-transit" class="btn btn-dark">See Inside the App</a>
             <a href="support.html" class="btn btn-primary">Support &amp; FAQ</a>
             <a href="https://doodaddude.github.io/ForestCityapp.privacy/" class="btn btn-ghost">Privacy Policy</a>
           </div>
@@ -98,245 +90,519 @@
               Built by a Londoner, for Londoners
             </div>
 
-            <div class="hero-stage">
-              <div class="hero-icon-pair">
-                <img src="assets/app-icon-light.png" alt="Forest City Light Mode app icon" width="152" height="152" class="stage-icon">
-                <img src="assets/app-icon-dark.png" alt="Forest City Dark Mode app icon" width="152" height="152" class="stage-icon">
-              </div>
+            <!-- Live Transit Preview Frame Inside Hero -->
+            <div class="iphone-shell iphone-shell-hero" aria-hidden="true">
+              <div class="iphone-screen">
+                <div class="iphone-island">
+                  <span>9:41</span>
+                  <span class="iphone-pill"></span>
+                  <span>5G</span>
+                </div>
 
-              <div class="stage-mini-cards" aria-label="Core numbers at a glance">
-                <div class="stage-mini">
-                  <span class="stage-emoji" aria-hidden="true">🌳</span>
-                  <div>
-                    <strong>192,750+ Trees</strong>
-                    <span>Mapped city inventory</span>
-                  </div>
-                </div>
-                <div class="stage-mini">
-                  <span class="stage-emoji" aria-hidden="true">🚌</span>
-                  <div>
-                    <strong>Live LTC &amp; Bus 687</strong>
-                    <span>Real-time bus radar</span>
-                  </div>
-                </div>
-                <div class="stage-mini">
-                  <span class="stage-emoji" aria-hidden="true">♻️</span>
-                  <div>
-                    <strong>Zones A to F</strong>
-                    <span>Local bin reminders</span>
-                  </div>
-                </div>
-                <div class="stage-mini">
-                  <span class="stage-emoji" aria-hidden="true">🛍️</span>
-                  <div>
-                    <strong>~250 Local Shops</strong>
-                    <span>Zero chains, all local</span>
-                  </div>
-                </div>
-              </div>
+                <div class="app-map-canvas app-map-canvas-hero">
+                  <svg class="app-map-svg" viewBox="0 0 320 200" preserveAspectRatio="none">
+                    <path d="M-10,150 C60,115 110,165 180,120 C240,85 280,110 330,90" fill="none" stroke="#9ecae8" stroke-width="14" stroke-linecap="round"/>
+                    <path d="M20,40 L150,95 L290,72" fill="none" stroke="#1574d6" stroke-width="4.5" stroke-linecap="round"/>
+                    <path d="M55,175 L150,95 L245,172" fill="none" stroke="#178d43" stroke-width="4" stroke-linecap="round"/>
+                    <circle cx="150" cy="95" r="5" fill="#ffffff" stroke="#1574d6" stroke-width="3"/>
+                  </svg>
 
-              <div class="stage-icon-strip" aria-label="Sample custom Home Screen icons">
-                <img src="assets/icons/combo-multiforest-light.png" alt="" width="34" height="34">
-                <img src="assets/icons/transit-blue-light.png" alt="" width="34" height="34">
-                <img src="assets/icons/trash-green-light.png" alt="" width="34" height="34">
-                <img src="assets/icons/shop-orange-light.png" alt="" width="34" height="34">
-                <img src="assets/icons/combo-multisunset-dark.png" alt="" width="34" height="34">
+                  <div class="app-topbar">
+                    <div class="app-topbar-row">
+                      <span class="app-brand-mini">
+                        <span class="app-menu-grid">⊞</span>
+                        TRANSIT
+                      </span>
+                      <span class="app-segmented">
+                        <span class="is-on">My</span>
+                        <span>All</span>
+                      </span>
+                    </div>
+                    <div class="app-chips">
+                      <span class="app-chip app-chip-blue">All</span>
+                      <span class="app-chip">2 Dundas</span>
+                      <span class="app-chip">6 Richmond</span>
+                      <span class="app-chip">20 Cherryhill</span>
+                    </div>
+                  </div>
+
+                  <span class="bus-pin bus-pin-blue">🚌 2</span>
+                  <span class="bus-pin bus-pin-green">🚌 6</span>
+                  <span class="bus-pin bus-pin-687">❄️ 687</span>
+                </div>
+
+                <div class="app-sheet">
+                  <div class="sheet-handle"></div>
+                  <div class="app-plan-btn">↗ Plan a trip</div>
+                  <div class="app-section-label">Nearby stops</div>
+                  <div class="arrival-row">
+                    <span class="led-badge led-blue">02</span>
+                    <div class="arrival-info">
+                      <strong>Dundas &amp; Richmond WB</strong>
+                      <span>Live &middot; Natural Science</span>
+                    </div>
+                    <div class="arrival-eta">Due<small>On time</small></div>
+                  </div>
+                  <div class="arrival-row">
+                    <span class="led-badge led-green">06</span>
+                    <div class="arrival-info">
+                      <strong>Richmond &amp; Oxford NB</strong>
+                      <span>Live &middot; University Hospital</span>
+                    </div>
+                    <div class="arrival-eta">4 min<small>Live ETA</small></div>
+                  </div>
+                </div>
               </div>
             </div>
 
             <div class="hero-chip hero-chip-bottom">
               <span class="chip-dot chip-green" aria-hidden="true"></span>
-              90 Handcrafted Light &amp; Dark Icons
+              Live LTC, Trails &amp; ~250 Local Shops
             </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- Core Features Grid -->
+    <!-- Deep Dive 1: Transit -->
+    <section id="deep-transit" class="section section-surface" aria-labelledby="transit-heading">
+      <div class="container deep-grid">
+        <div class="deep-visual">
+          <div class="iphone-shell" aria-label="Transit tab mockup showing live LTC map, LED route numbers, and stop arrivals">
+            <div class="iphone-screen">
+              <div class="iphone-island">
+                <span>8:14</span>
+                <span class="iphone-pill"></span>
+                <span>5G 94%</span>
+              </div>
+
+              <div class="app-map-canvas">
+                <svg class="app-map-svg" viewBox="0 0 320 225" preserveAspectRatio="none">
+                  <path d="M-15,175 C55,135 120,188 190,140 C245,102 285,122 335,102" fill="none" stroke="#9ecae8" stroke-width="15" stroke-linecap="round"/>
+                  <path d="M18,52 L145,112 L300,80" fill="none" stroke="#1574d6" stroke-width="4.5" stroke-linecap="round"/>
+                  <path d="M72,200 L145,112 L238,195" fill="none" stroke="#178d43" stroke-width="4" stroke-linecap="round"/>
+                  <path d="M145,18 L145,112 L195,210" fill="none" stroke="#e6680a" stroke-width="3.5" stroke-dasharray="6 5" stroke-linecap="round"/>
+                  <circle cx="145" cy="112" r="5" fill="#ffffff" stroke="#1574d6" stroke-width="3"/>
+                  <circle cx="222" cy="96" r="4" fill="#ffffff" stroke="#1574d6" stroke-width="2.5"/>
+                </svg>
+
+                <div class="app-topbar">
+                  <div class="app-topbar-row">
+                    <span class="app-brand-mini">
+                      <span class="app-menu-grid">⊞</span>
+                      TRANSIT &middot; 84 live
+                    </span>
+                    <span class="app-segmented">
+                      <span class="is-on">My</span>
+                      <span>All</span>
+                    </span>
+                  </div>
+                  <div class="app-chips">
+                    <span class="app-chip app-chip-blue">All</span>
+                    <span class="app-chip">2</span>
+                    <span class="app-chip">6</span>
+                    <span class="app-chip">13</span>
+                    <span class="app-chip">20</span>
+                    <span class="app-chip">102</span>
+                  </div>
+                </div>
+
+                <span class="bus-pin bus-pin-blue">🚌 2</span>
+                <span class="bus-pin bus-pin-green">🚌 6</span>
+                <span class="bus-pin bus-pin-orange">🚌 20</span>
+                <span class="bus-pin bus-pin-687">❄️ Bus 687</span>
+              </div>
+
+              <div class="app-sheet">
+                <div class="sheet-handle"></div>
+                <div class="app-plan-btn">↗ Plan a trip</div>
+                <div class="app-section-label">Richmond &amp; King NB &middot; 140 m</div>
+
+                <div class="arrival-row">
+                  <span class="led-badge led-blue">02</span>
+                  <div class="arrival-info">
+                    <strong>Natural Science</strong>
+                    <span>• Live &middot; On time</span>
+                  </div>
+                  <div class="arrival-eta">Due<small>8:15 AM</small></div>
+                </div>
+
+                <div class="arrival-row">
+                  <span class="led-badge led-green">06</span>
+                  <div class="arrival-info">
+                    <strong>University Hospital</strong>
+                    <span>• Live &middot; 4 min away</span>
+                  </div>
+                  <div class="arrival-eta">4 min<small>8:18 AM</small></div>
+                </div>
+
+                <div class="arrival-row">
+                  <span class="led-badge led-orange">20</span>
+                  <div class="arrival-info">
+                    <strong>Fanshawe College</strong>
+                    <span>• Live &middot; +2 min delay</span>
+                  </div>
+                  <div class="arrival-eta">8 min<small>8:22 AM</small></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="deep-copy">
+          <p class="section-kicker">Transit &middot; Live LTC Radar</p>
+          <h2 id="transit-heading">Real-time LTC buses, LED headsigns &amp; friendly trip planning</h2>
+          <p class="deep-lead">
+            Skip clunky PDF timetables and slow mobile web portals. Forest City turns London Transit's live open feeds into an instant commuter map built specifically for London riders.
+          </p>
+
+          <ul class="deep-list">
+            <li>
+              <span class="deep-dot icon-blue" aria-hidden="true">🚌</span>
+              <div>
+                <strong>Glowing 7-Segment LED Route Signs &amp; Live Arrival ETAs</strong>
+                <span>Inspect any nearby stop for crisp bus-sign LED numbers, headsign destinations, live GPS update timestamps, and delay warnings in minutes.</span>
+              </div>
+            </li>
+            <li>
+              <span class="deep-dot icon-green" aria-hidden="true">🎯</span>
+              <div>
+                <strong>Instant My | All Route Switcher</strong>
+                <span>Toggle between <strong>My Routes</strong> and <strong>All</strong> right from the top bar so your map focuses strictly on the buses you ride every morning.</span>
+              </div>
+            </li>
+            <li>
+              <span class="deep-dot icon-orange" aria-hidden="true">🧭</span>
+              <div>
+                <strong>Plan a Trip with Quick London Presets</strong>
+                <span>One-tap presets for Home, Secondary, Western University, Fanshawe College, Masonville, White Oaks, Downtown, and Victoria Hospital with walk + bus transfer paths.</span>
+              </div>
+            </li>
+            <li>
+              <span class="deep-dot icon-teal" aria-hidden="true">❄️</span>
+              <div>
+                <strong>Bus 687 Festive Tracker &amp; Custom Map Styles</strong>
+                <span>Spot LTC's <strong>Holiday Wrapped Bus 687</strong> with a snowflake radar marker from Nov 20 to Dec 31, and switch between standard, dark, or satellite maps.</span>
+              </div>
+            </li>
+          </ul>
+
+          <div class="deep-tags">
+            <span class="deep-tag">Live GPS Vehicles</span>
+            <span class="deep-tag">Next 6 Stops View</span>
+            <span class="deep-tag">One-Tap Origin Swap</span>
+            <span class="deep-tag">Edge-Cached Speed</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Deep Dive 2: Trails & Trail Log -->
+    <section id="deep-trails" class="section" aria-labelledby="trails-heading">
+      <div class="container deep-grid deep-grid-reverse">
+        <div class="deep-copy">
+          <p class="section-kicker">Trails &middot; Thames Valley Parkway &amp; Parks</p>
+          <h2 id="trails-heading">Mapped London trails with elevation stats &amp; a private photo Trail Log</h2>
+          <p class="deep-lead">
+            Explore the Thames Valley Parkway and multi-use park trails across every corner of London, compare walking and biking times, and keep personal visit memories saved privately on your device.
+          </p>
+
+          <ul class="deep-list">
+            <li>
+              <span class="deep-dot icon-green" aria-hidden="true">🥾</span>
+              <div>
+                <strong>Satellite Trails Map &amp; Trailhead Pins</strong>
+                <span>Pick any route from the top chip strip or list to draw its exact City of London geometry over satellite or street maps with surface and path-type tags.</span>
+              </div>
+            </li>
+            <li>
+              <span class="deep-dot icon-purple" aria-hidden="true">📊</span>
+              <div>
+                <strong>4-Stat Trail Cards + Real Elevation Profiles</strong>
+                <span>Automatically calculates total <strong>Distance</strong>, <strong>Est. Walk</strong>, <strong>Est. Bike</strong>, and live <strong>Elevation gain &amp; min/max</strong> alongside Wikimedia trail photos.</span>
+              </div>
+            </li>
+            <li>
+              <span class="deep-dot icon-blue" aria-hidden="true">🗺️</span>
+              <div>
+                <strong>Instant Google Reviews &amp; Apple Walk Here</strong>
+                <span>Check real hiker reviews in Google Maps or launch walking directions straight to the trailhead in Apple Maps with a single tap.</span>
+              </div>
+            </li>
+            <li>
+              <span class="deep-dot icon-orange" aria-hidden="true">📷</span>
+              <div>
+                <strong>On-Device Trail Log &amp; ★ Favourites Filter</strong>
+                <span>Star your go-to loops and record dated Trail Log visits with notes and PhotosPicker pictures, stored strictly in your phone's local Documents folder.</span>
+              </div>
+            </li>
+          </ul>
+
+          <div class="deep-tags">
+            <span class="deep-tag">TVP &amp; Connector Trails</span>
+            <span class="deep-tag">Open-Elevation Stats</span>
+            <span class="deep-tag">Wikimedia Trail Photos</span>
+            <span class="deep-tag">100% Local Photos</span>
+          </div>
+        </div>
+
+        <div class="deep-visual">
+          <div class="iphone-shell" aria-label="Trails tab mockup showing Thames Valley Parkway map, 4-stat grid, action buttons, and Trail Log">
+            <div class="iphone-screen">
+              <div class="iphone-island">
+                <span style="color:#ffffff;">10:22</span>
+                <span class="iphone-pill"></span>
+                <span style="color:#ffffff;">5G</span>
+              </div>
+
+              <div class="app-map-canvas app-map-satellite">
+                <svg class="app-map-svg" viewBox="0 0 320 225" preserveAspectRatio="none">
+                  <path d="M-10,160 C70,120 140,175 215,120 C265,86 300,104 335,92" fill="none" stroke="rgba(56,115,152,0.55)" stroke-width="20" stroke-linecap="round"/>
+                  <path d="M34,162 C88,118 135,148 188,108 C228,82 268,94 298,74" fill="none" stroke="rgba(255,255,255,0.9)" stroke-width="8" stroke-linecap="round"/>
+                  <path d="M34,162 C88,118 135,148 188,108 C228,82 268,94 298,74" fill="none" stroke="#24b85c" stroke-width="5" stroke-linecap="round"/>
+                  <circle cx="34" cy="162" r="10" fill="#1f8f47" stroke="#ffffff" stroke-width="2.5"/>
+                </svg>
+
+                <div class="app-topbar">
+                  <div class="app-topbar-row">
+                    <span class="app-brand-mini">
+                      <span class="app-menu-grid">⊞</span>
+                      TRAILS &middot; 42 trails
+                    </span>
+                    <span class="trail-log-pill">📖 Trail Log</span>
+                  </div>
+                  <div class="app-chips">
+                    <span class="app-chip">All</span>
+                    <span class="app-chip app-chip-orange">★ Favorites</span>
+                    <span class="app-chip app-chip-green">Thames Valley Pkwy</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="app-sheet">
+                <div class="sheet-handle"></div>
+                <div class="trail-head-row">
+                  <div>
+                    <h4>Thames Valley Parkway</h4>
+                    <div class="trail-meta-line">
+                      <span>Asphalt Multi-Use</span>
+                      <span class="tvp-pill">TVP</span>
+                    </div>
+                  </div>
+                  <span>⭐</span>
+                </div>
+
+                <div class="trail-btn-row">
+                  <span class="t-btn t-btn-green">★ Reviews</span>
+                  <span class="t-btn t-btn-blue">🚶 Walk Here</span>
+                  <span class="t-btn t-btn-orange">📷 Log Visit</span>
+                </div>
+
+                <div class="trail-stats-4">
+                  <div class="trail-stat"><small>Distance</small><strong>45.2 km</strong></div>
+                  <div class="trail-stat"><small>Est. Walk</small><strong>9 hr 2 min</strong></div>
+                  <div class="trail-stat"><small>Est. Bike</small><strong>2 hr 16 min</strong></div>
+                  <div class="trail-stat"><small>Elevation</small><strong>+148m (236-282m)</strong></div>
+                </div>
+
+                <div class="trail-visit-card">
+                  <div>
+                    <strong>Trail Log (3 visits)</strong>
+                    <span>Latest: Sunny ride from Gibbons Park &middot; 1 photo</span>
+                  </div>
+                  <span>🖼️</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Deep Dive 3: Shop Local (Dark Slate Keynote Band) -->
+    <section id="deep-shop" class="section section-dark" aria-labelledby="shop-heading">
+      <div class="container deep-grid">
+        <div class="deep-visual">
+          <div class="iphone-shell" aria-label="Shop Local tab mockup showing independent London businesses and LTC directions">
+            <div class="iphone-screen app-shop-screen">
+              <div class="iphone-island">
+                <span>1:35</span>
+                <span class="iphone-pill"></span>
+                <span>5G</span>
+              </div>
+
+              <div class="shop-nav">
+                <span class="app-menu-grid">⊞</span>
+                <span>Shop Local</span>
+                <span class="shop-add-pill">+ Add from Maps</span>
+              </div>
+
+              <div class="shop-search">🔍 Search local London shops</div>
+
+              <div class="app-chips shop-chips">
+                <span class="app-chip app-chip-pink">All (250+)</span>
+                <span class="app-chip">Coffee &amp; Bakeries</span>
+                <span class="app-chip">Local Eats</span>
+                <span class="app-chip">Books &amp; Music</span>
+              </div>
+
+              <div class="shop-group-card">
+                <div class="shop-group-head">
+                  <span>☕ Coffee &amp; Bakeries</span>
+                  <span style="color:#6b7280;font-weight:700;">18 ⌃</span>
+                </div>
+
+                <div class="shop-row">
+                  <span class="shop-badge">🥐</span>
+                  <div>
+                    <strong>Black Walnut Bakery Cafe (Wortley)</strong>
+                    <span>Wortley Village &middot; 134 Wortley Rd</span>
+                  </div>
+                </div>
+
+                <div class="shop-row">
+                  <span class="shop-badge">🥖</span>
+                  <div>
+                    <strong>The Artisan Bakery</strong>
+                    <span>Old East Village &middot; 864 Dundas St</span>
+                  </div>
+                </div>
+
+                <div class="shop-row">
+                  <span class="shop-badge">☕</span>
+                  <div>
+                    <strong>Hasbeans Coffee</strong>
+                    <span>Downtown &middot; 130 King St (Market)</span>
+                  </div>
+                </div>
+
+                <div class="shop-row">
+                  <span class="shop-badge">🍪</span>
+                  <div>
+                    <strong>Reset Social Cafe</strong>
+                    <span>Downtown &middot; 503 Talbot St</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="shop-ltc-cta">
+                <div>
+                  <strong style="display:block;color:#111827;">Covent Garden &amp; Wortley</strong>
+                  <span style="color:#4b5563;">Direct transit or Reviews</span>
+                </div>
+                <span class="shop-ltc-pill">🚌 Get Directions with LTC</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="deep-copy">
+          <p class="section-kicker kicker-light">Shop Local &middot; ~250 Independent Gems</p>
+          <h2 id="shop-heading">Strictly independent London businesses, zero chains allowed</h2>
+          <p class="deep-lead">
+            Forest City screens out over 130 big-box retailers, banks, and national fast-food franchises so you can actually discover independent bakeries, coffee roasters, record stores, vintage shops, markets, and local eateries.
+          </p>
+
+          <ul class="deep-list">
+            <li>
+              <span class="deep-dot icon-pink" aria-hidden="true">🛍️</span>
+              <div>
+                <strong>1 to 3 Locations Max, Zero Corporate Chains</strong>
+                <span>Organized cleanly into 7 categories (Coffee &amp; Bakeries, Markets &amp; Groceries, Local Eats, Books/Music/Gifts, Craft Breweries, Boutiques &amp; Specialty, and Home &amp; Garden).</span>
+              </div>
+            </li>
+            <li>
+              <span class="deep-dot icon-orange" aria-hidden="true">📍</span>
+              <div>
+                <strong>7 London Neighbourhood Corridors + Add from Maps</strong>
+                <span>Browse Downtown &amp; Richmond Row, Wortley Village, Old East Village, Hyde Park, Masonville, Argyle, and Byron, or search Apple Maps to auto-verify and add hidden local gems yourself.</span>
+              </div>
+            </li>
+            <li>
+              <span class="deep-dot icon-blue" aria-hidden="true">🚌</span>
+              <div>
+                <strong>One-Tap Get Directions with LTC</strong>
+                <span>Jump directly from any shop card into the Transit Trip Planner with the store pre-filled as your destination from home or your current GPS spot.</span>
+              </div>
+            </li>
+            <li>
+              <span class="deep-dot icon-green" aria-hidden="true">✨</span>
+              <div>
+                <strong>Fresh Favicons, Reviews &amp; Inline Edit Reports</strong>
+                <span>Loads live shop website icons and public contact links, opens native Google Maps reviews, and lets you report updates or closures directly from the card.</span>
+              </div>
+            </li>
+          </ul>
+
+          <div class="deep-tags">
+            <span class="deep-tag">Zero Big-Box Chains</span>
+            <span class="deep-tag">7 Local Categories</span>
+            <span class="deep-tag">Auto-Verify Local Maps</span>
+            <span class="deep-tag">Direct LTC Trip Link</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Other Core London Tools (Compact 2x2 Grid) -->
     <section id="features" class="section section-surface" aria-labelledby="features-heading">
       <div class="container">
         <div class="section-header">
-          <p class="section-kicker">Everything Built In</p>
-          <h2 id="features-heading">Everything you need across the Forest City</h2>
+          <p class="section-kicker">Plus 4 More Everyday London Tools</p>
+          <h2 id="features-heading">Curbside waste, property lines, 192,750+ trees &amp; by-laws</h2>
           <p class="section-subtitle">
-            No juggling five slow mobile websites just to check when garbage day is, catch the next LTC bus, read a city by-law, or see if a tree on your street is city-owned.
+            Pin your favourite 4 tabs to your bottom bar during the 3-step welcome setup, and reach every remaining tool from the upper-left 2x2 menu.
           </p>
         </div>
 
-        <ul class="benefits-grid" role="list">
-          <li class="benefit-card reveal-on-scroll">
+        <ul class="benefits-grid benefits-grid-2" role="list">
+          <li class="benefit-card">
             <div class="benefit-icon icon-green" aria-hidden="true">
               <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
                 <path d="M3 6h18"/><path d="M8 6V4h8v2"/><path d="M19 6l-1 14H6L5 6"/><path d="M10 11v6"/><path d="M14 11v6"/>
               </svg>
             </div>
-            <h3>Trash &amp; Recycling Calendar</h3>
-            <p>Look up any London address or use GPS to find your curbside pickup zone (Zones A through F), interactive calendar, and local notifications.</p>
-            <ul class="benefit-bullets">
-              <li>Garbage, Blue Box, Green Bin, Yard Waste, and Container Exemption dates</li>
-              <li>Save both Home and Secondary addresses for one-tap lookup</li>
-              <li>Evening-before and morning-of alerts plus Waste Reduction tips</li>
-            </ul>
+            <h3>Trash &amp; Recycling Calendar (Zones A to F)</h3>
+            <p>Look up any London address or GPS spot to view Garbage, Blue Box, Green Bin, Yard Waste, and Container Exemption days with local evening-before and morning-of reminders plus Home &amp; Secondary addresses.</p>
           </li>
 
-          <li class="benefit-card reveal-on-scroll">
-            <div class="benefit-icon icon-blue" aria-hidden="true">
-              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
-                <rect x="4" y="3" width="16" height="14" rx="3"/><path d="M4 11h16"/><path d="M8 17v3"/><path d="M16 17v3"/><circle cx="8" cy="14" r="1"/><circle cx="16" cy="14" r="1"/>
-              </svg>
-            </div>
-            <h3>Live LTC Bus &amp; Trip Planner</h3>
-            <p>Track London Transit buses across the city in real time with route badges, vehicle bearings, and live stop countdowns.</p>
-            <ul class="benefit-bullets">
-              <li>Quick <strong>My | All</strong> route toggle in the Transit top bar</li>
-              <li>Plan a Trip presets for Western, Fanshawe, Masonville, White Oaks, Downtown, and Victoria Hospital</li>
-              <li>Spot Holiday Wrapped Bus 687 snowflake marker (Nov 20 to Dec 31)</li>
-            </ul>
-          </li>
-
-          <li class="benefit-card reveal-on-scroll">
+          <li class="benefit-card">
             <div class="benefit-icon icon-teal" aria-hidden="true">
               <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
                 <path d="M12 2L7 9h3l-4 6h4l-3 5h10l-3-5h4l-4-6h3L12 2z"/>
               </svg>
             </div>
-            <h3>Property Lines &amp; 192,750+ Trees</h3>
-            <p>Tap any parcel on satellite or City of London 2026 aerial imagery to inspect lot boundaries, edge lengths, zoning, and city trees.</p>
-            <ul class="benefit-bullets">
-              <li>Zoning, Generalized Land Use, Assessment Roll, MPAC class, Ward, Heritage, Flood lines, and The London Plan PDFs</li>
-              <li>Search 192,750+ active city trees by species, street, or GIS ID</li>
-              <li>Direct <strong>Report Tree</strong> action for Service London, trees@london.ca, and dispatch</li>
-            </ul>
+            <h3>Property Lines &amp; 192,750+ City Trees</h3>
+            <p>Tap parcels on satellite or City of London 2026 aerial maps for lot edges (ft/m), zoning, roll numbers, The London Plan PDFs, heritage/flood flags, and searchable city tree records with one-tap Report Tree auto-copy.</p>
           </li>
 
-          <li class="benefit-card reveal-on-scroll">
+          <li class="benefit-card">
             <div class="benefit-icon icon-indigo" aria-hidden="true">
               <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
                 <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/>
               </svg>
             </div>
             <h3>City By-laws Reader</h3>
-            <p>Browse Noise, Animal Care, Property Standards, Yards &amp; Waste, Parks, Streets, Traffic, Building, and Tree by-laws in seconds.</p>
-            <ul class="benefit-bullets">
-              <li>Opens neatly collapsed by category with instant keyword search</li>
-              <li>Reader with adjustable font size, serif or sans type, spacing, and dark mode</li>
-            </ul>
+            <p>Organized neatly collapsed by category (Noise, Animal Care, Property Standards, Yards &amp; Waste, Parks, Streets, Traffic, Trees) with instant search, font size, serif/sans options, and light/dark reading themes.</p>
           </li>
 
-          <li class="benefit-card reveal-on-scroll">
+          <li class="benefit-card">
             <div class="benefit-icon icon-purple" aria-hidden="true">
               <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
                 <path d="M3 21h18"/><path d="M5 21V9l7-5 7 5v12"/><path d="M9 21v-6h6v6"/>
               </svg>
             </div>
-            <h3>City Hall, Wards &amp; Contacts</h3>
-            <p>Look up your Electoral Ward and City Councillor, check municipal departments, and reach verified City of London dispatch and service numbers.</p>
-            <ul class="benefit-bullets">
-              <li>Non-emergency, after-hours dispatch, animal control, and civic phone links</li>
-              <li>Refreshes on demand without slowing down app launch</li>
-            </ul>
+            <h3>City Hall, Wards &amp; Custom 2x2 Menu</h3>
+            <p>Find your Electoral Ward and City Councillor, reach verified after-hours dispatch and civic phone numbers on demand, and arrange your bottom bar anytime in Settings.</p>
           </li>
-
-          <li class="benefit-card reveal-on-scroll">
-            <div class="benefit-icon icon-yellow" aria-hidden="true">
-              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M3 17l6-6 4 4 8-8"/><path d="M17 7h4v4"/>
-              </svg>
-            </div>
-            <h3>Thames Valley Trails &amp; Log</h3>
-            <p>Explore London's trail network and Thames Valley Parkway with highlighted map routes, path surfaces, length, and difficulty ratings.</p>
-            <ul class="benefit-bullets">
-              <li>Star favourite trails and open trailheads in Apple Maps or Google Maps</li>
-              <li>Keep a private on-device <strong>Trail Log</strong> with timestamps and photos</li>
-            </ul>
-          </li>
-
-          <li class="benefit-card reveal-on-scroll">
-            <div class="benefit-icon icon-orange" aria-hidden="true">
-              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M3 9l1-5h16l1 5"/><path d="M5 9v11h14V9"/><path d="M9 20v-6h6v6"/>
-              </svg>
-            </div>
-            <h3>Shop Local (~250 Shops)</h3>
-            <p>Discover independent London shops, bakeries, coffee roasters, restaurants, vintage stores, bike shops, markets, and record stores.</p>
-            <ul class="benefit-bullets">
-              <li>Strictly independent local businesses (1 to 3 locations, zero big-box chains)</li>
-              <li>One-tap <strong>Get Directions with LTC</strong>, Google Maps reviews, and inline edit reports</li>
-            </ul>
-          </li>
-
-          <li class="benefit-card reveal-on-scroll">
-            <div class="benefit-icon icon-pink" aria-hidden="true">
-              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
-                <rect x="3" y="3" width="8" height="8" rx="2"/><rect x="13" y="3" width="8" height="8" rx="2"/><rect x="3" y="13" width="8" height="8" rx="2"/><rect x="13" y="13" width="8" height="8" rx="2"/>
-              </svg>
-            </div>
-            <h3>Custom Tabs &amp; Guided Onboarding</h3>
-            <p>Start with a friendly 3-step setup to pick your top 4 pinned tabs beside Settings and configure your favourite LTC bus routes.</p>
-            <ul class="benefit-bullets">
-              <li>Unassigned tabs always stay one tap away in the upper-left 2x2 menu</li>
-              <li>Replay welcome setup or change your 90 custom Home Screen icons anytime</li>
-            </ul>
-          </li>
-
-          <li class="benefit-card reveal-on-scroll">
-            <div class="benefit-icon icon-green" aria-hidden="true">
-              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/>
-              </svg>
-            </div>
-            <h3>Built for Speed &amp; Privacy</h3>
-            <p>Native SwiftUI screens backed by on-device property caching and a stateless edge-cached LTC relay so hundreds of Londoners can check at once.</p>
-            <ul class="benefit-bullets">
-              <li>Zero ads, zero user accounts, and zero cross-app analytics SDKs</li>
-              <li>Everything saved by you remains privately on your iPhone or iPad</li>
-            </ul>
-          </li>
-        </ul>
-      </div>
-    </section>
-
-    <!-- Local Highlights Spotlight -->
-    <section id="highlights" class="section" aria-labelledby="highlights-heading">
-      <div class="container">
-        <div class="section-header">
-          <p class="section-kicker">Details That Matter Locally</p>
-          <h2 id="highlights-heading">Packed with real London, Ontario datasets</h2>
-          <p class="section-subtitle">
-            From seasonal festive touches on LTC Transit to official 2026 aerial maps and neighborhood business picks, every detail is tailored to London.
-          </p>
-        </div>
-
-        <div class="pet-spotlight reveal-on-scroll">
-          <div class="pet-badge" aria-hidden="true">❄️</div>
-          <div>
-            <h3>Spot Holiday Wrapped Bus 687 &amp; Explore 192,750+ Trees</h3>
-            <p>
-              Between November 20 and December 31, Forest City automatically highlights LTC's festive <strong>Holiday Wrapped Bus 687</strong> with a special snowflake map marker and quick-find button. Year-round, inspect every boulevard and park tree or measure parcel boundaries on City of London 2026 aerial imagery.
-            </p>
-          </div>
-        </div>
-
-        <ul class="sensory-grid" role="list">
-          <li class="sensory-chip"><span aria-hidden="true">🛰️</span> 2026 Aerial Map Tiles</li>
-          <li class="sensory-chip"><span aria-hidden="true">📏</span> Lot Edge Lengths (ft / m)</li>
-          <li class="sensory-chip"><span aria-hidden="true">📘</span> The London Plan PDFs</li>
-          <li class="sensory-chip"><span aria-hidden="true">🎄</span> Bus 687 Festive Radar</li>
-          <li class="sensory-chip"><span aria-hidden="true">📷</span> On-Device Trail Log</li>
-          <li class="sensory-chip"><span aria-hidden="true">🔔</span> Local Bin Notifications</li>
-          <li class="sensory-chip"><span aria-hidden="true">☕</span> Independent Cafes</li>
-          <li class="sensory-chip"><span aria-hidden="true">🎧</span> Record &amp; Book Shops</li>
-          <li class="sensory-chip"><span aria-hidden="true">🏛️</span> Ward &amp; Councillor Lookup</li>
-          <li class="sensory-chip"><span aria-hidden="true">🌲</span> Tree Issue Auto-Copy</li>
         </ul>
       </div>
     </section>
 
     <!-- Story Section -->
-    <section id="story" class="section section-surface" aria-labelledby="story-heading">
+    <section id="story" class="section" aria-labelledby="story-heading">
       <div class="container">
-        <div class="story-card reveal-on-scroll">
+        <div class="story-card">
           <img src="assets/app-icon-light.png" alt="Forest City app icon" width="112" height="112" loading="lazy" class="story-icon">
           <div>
             <p class="section-kicker">Our Story</p>
@@ -345,7 +611,7 @@
               Whether you grew up here, just moved for Western or Fanshawe, or spend weekends exploring our trails and independent shops, Forest City was handcrafted right here at home to make everyday life in London simpler.
             </p>
             <p>
-              Have a favourite local spot to add, a bug to report, or want to see other iOS, Mac, and hardware projects I have built?
+              Have a favourite local spot to add, a bug to report, or want to check out my other iOS, Mac, and hardware projects?
             </p>
             <div class="story-actions">
               <a href="https://github.com/doodaddude" target="_blank" rel="noopener noreferrer" class="btn btn-dark">
@@ -361,212 +627,43 @@
       </div>
     </section>
 
-    <!-- Custom Icons Showcase (Dark Keynote Band) -->
-    <section id="icons" class="section section-dark" aria-labelledby="gallery-heading">
+    <!-- Compact Icons Note + Under the Hood + Privacy Promise -->
+    <section id="platforms" class="section section-surface" aria-labelledby="platforms-heading">
       <div class="container">
-        <div class="gallery-top">
-          <div>
-            <p class="section-kicker kicker-light">Personalize Your Home Screen</p>
-            <h2 id="gallery-heading">90 handcrafted Light &amp; Dark icons</h2>
-            <p class="gallery-subtitle">
-              Switch between classic London symbols, iOS colours, and 10 multi-colour themes right inside Settings. Tap any icon to inspect up close.
-            </p>
+        <div class="icons-compact">
+          <div class="icons-compact-copy">
+            <h3>Optional Custom Home Screen Icons</h3>
+            <p>90 Light &amp; Dark icons (including 10 multi-colour themes) are tucked inside Settings if you like matching your wallpaper.</p>
           </div>
-
-          <div class="filter-bar" role="group" aria-label="Filter icons by style">
-            <button type="button" class="filter-btn is-active" data-filter="all" aria-pressed="true">All Styles (12)</button>
-            <button type="button" class="filter-btn" data-filter="light" aria-pressed="false">Light Mode</button>
-            <button type="button" class="filter-btn" data-filter="dark" aria-pressed="false">Dark Mode</button>
-            <button type="button" class="filter-btn" data-filter="multi" aria-pressed="false">Multi-Colour</button>
+          <div class="icons-compact-strip" aria-hidden="true">
+            <img src="assets/app-icon-light.png" alt="" width="40" height="40" loading="lazy">
+            <img src="assets/app-icon-dark.png" alt="" width="40" height="40" loading="lazy">
+            <img src="assets/icons/combo-multiforest-light.png" alt="" width="40" height="40" loading="lazy">
+            <img src="assets/icons/transit-blue-light.png" alt="" width="40" height="40" loading="lazy">
+            <img src="assets/icons/shop-orange-light.png" alt="" width="40" height="40" loading="lazy">
+            <img src="assets/icons/combo-multisunset-dark.png" alt="" width="40" height="40" loading="lazy">
           </div>
         </div>
 
-        <div class="gallery-grid" id="gallery-grid">
-          <article class="shot-card" data-category="light">
-            <button type="button" class="shot-trigger" data-src="assets/app-icon-light.png" data-title="Forest City Classic (Light)" data-caption="The default Forest City Light Mode Home Screen icon.">
-              <div class="icon-stage">
-                <img src="assets/app-icon-light.png" alt="Forest City Classic Light icon" width="112" height="112" loading="lazy">
-              </div>
-              <div class="shot-meta">
-                <span class="shot-tag">Light Mode</span>
-                <h3>Classic Forest Light</h3>
-                <p>Default crisp green Forest City emblem.</p>
-              </div>
-            </button>
-          </article>
-
-          <article class="shot-card" data-category="dark">
-            <button type="button" class="shot-trigger" data-src="assets/app-icon-dark.png" data-title="Forest City Classic (Dark)" data-caption="Deep evening counterpart built for iOS Dark Home Screens.">
-              <div class="icon-stage">
-                <img src="assets/app-icon-dark.png" alt="Forest City Classic Dark icon" width="112" height="112" loading="lazy">
-              </div>
-              <div class="shot-meta">
-                <span class="shot-tag">Dark Mode</span>
-                <h3>Classic Forest Dark</h3>
-                <p>Matching Dark Mode Home Screen edition.</p>
-              </div>
-            </button>
-          </article>
-
-          <article class="shot-card" data-category="multi">
-            <button type="button" class="shot-trigger" data-src="assets/icons/combo-multiforest-light.png" data-title="Multi-Colour: Forest Combo (Light)" data-caption="Signature London combo artwork in the MultiForest palette.">
-              <div class="icon-stage">
-                <img src="assets/icons/combo-multiforest-light.png" alt="MultiForest Combo Light icon" width="112" height="112" loading="lazy">
-              </div>
-              <div class="shot-meta">
-                <span class="shot-tag">Multi-Colour</span>
-                <h3>MultiForest Light</h3>
-                <p>Vibrant multi-tone London skyline combo.</p>
-              </div>
-            </button>
-          </article>
-
-          <article class="shot-card" data-category="multi">
-            <button type="button" class="shot-trigger" data-src="assets/icons/combo-multiforest-dark.png" data-title="Multi-Colour: Forest Combo (Dark)" data-caption="Dark-backed MultiForest combo artwork from the 10 multi-colour themes.">
-              <div class="icon-stage">
-                <img src="assets/icons/combo-multiforest-dark.png" alt="MultiForest Combo Dark icon" width="112" height="112" loading="lazy">
-              </div>
-              <div class="shot-meta">
-                <span class="shot-tag">Multi-Colour</span>
-                <h3>MultiForest Dark</h3>
-                <p>High-contrast dark combo palette.</p>
-              </div>
-            </button>
-          </article>
-
-          <article class="shot-card" data-category="multi">
-            <button type="button" class="shot-trigger" data-src="assets/icons/combo-multisunset-light.png" data-title="Multi-Colour: Sunset Combo" data-caption="Warm Thames sunset gradient across the Forest City combo badge.">
-              <div class="icon-stage">
-                <img src="assets/icons/combo-multisunset-light.png" alt="MultiSunset Combo icon" width="112" height="112" loading="lazy">
-              </div>
-              <div class="shot-meta">
-                <span class="shot-tag">Multi-Colour</span>
-                <h3>MultiSunset Theme</h3>
-                <p>Warm sunset palette from the 10 themes.</p>
-              </div>
-            </button>
-          </article>
-
-          <article class="shot-card" data-category="multi">
-            <button type="button" class="shot-trigger" data-src="assets/icons/combo-multiocean-light.png" data-title="Multi-Colour: Ocean Combo" data-caption="Cool river and Great Lakes blue palette.">
-              <div class="icon-stage">
-                <img src="assets/icons/combo-multiocean-light.png" alt="MultiOcean Combo icon" width="112" height="112" loading="lazy">
-              </div>
-              <div class="shot-meta">
-                <span class="shot-tag">Multi-Colour</span>
-                <h3>MultiOcean Theme</h3>
-                <p>Cool blue-green Thames palette.</p>
-              </div>
-            </button>
-          </article>
-
-          <article class="shot-card" data-category="light">
-            <button type="button" class="shot-trigger" data-src="assets/icons/transit-blue-light.png" data-title="LTC Transit Blue (Light)" data-caption="Transit-themed icon with bold commuter blue backdrop.">
-              <div class="icon-stage">
-                <img src="assets/icons/transit-blue-light.png" alt="Transit Blue Light icon" width="112" height="112" loading="lazy">
-              </div>
-              <div class="shot-meta">
-                <span class="shot-tag">Light Mode</span>
-                <h3>Transit Blue</h3>
-                <p>Dedicated icon for daily LTC riders.</p>
-              </div>
-            </button>
-          </article>
-
-          <article class="shot-card" data-category="dark">
-            <button type="button" class="shot-trigger" data-src="assets/icons/transit-blue-dark.png" data-title="LTC Transit Blue (Dark)" data-caption="Dark edition of the Transit Blue icon.">
-              <div class="icon-stage">
-                <img src="assets/icons/transit-blue-dark.png" alt="Transit Blue Dark icon" width="112" height="112" loading="lazy">
-              </div>
-              <div class="shot-meta">
-                <span class="shot-tag">Dark Mode</span>
-                <h3>Transit Blue Dark</h3>
-                <p>Evening commuter Dark Mode icon.</p>
-              </div>
-            </button>
-          </article>
-
-          <article class="shot-card" data-category="light">
-            <button type="button" class="shot-trigger" data-src="assets/icons/trash-green-light.png" data-title="Curbside Green (Light)" data-caption="Recycling and green bin themed icon.">
-              <div class="icon-stage">
-                <img src="assets/icons/trash-green-light.png" alt="Trash Green icon" width="112" height="112" loading="lazy">
-              </div>
-              <div class="shot-meta">
-                <span class="shot-tag">Light Mode</span>
-                <h3>Curbside Green</h3>
-                <p>Inspired by London waste and green bin days.</p>
-              </div>
-            </button>
-          </article>
-
-          <article class="shot-card" data-category="light">
-            <button type="button" class="shot-trigger" data-src="assets/icons/shop-orange-light.png" data-title="Shop Local Orange (Light)" data-caption="Warm storefront icon celebrating ~250 independent shops.">
-              <div class="icon-stage">
-                <img src="assets/icons/shop-orange-light.png" alt="Shop Local Orange icon" width="112" height="112" loading="lazy">
-              </div>
-              <div class="shot-meta">
-                <span class="shot-tag">Light Mode</span>
-                <h3>Shop Local Orange</h3>
-                <p>Celebrating independent London storefronts.</p>
-              </div>
-            </button>
-          </article>
-
-          <article class="shot-card" data-category="dark">
-            <button type="button" class="shot-trigger" data-src="assets/icons/tree-teal-dark.png" data-title="City Trees Teal (Dark)" data-caption="Arboretum teal dark icon honoring London's 192,750+ city trees.">
-              <div class="icon-stage">
-                <img src="assets/icons/tree-teal-dark.png" alt="Tree Teal Dark icon" width="112" height="112" loading="lazy">
-              </div>
-              <div class="shot-meta">
-                <span class="shot-tag">Dark Mode</span>
-                <h3>Forest Canopy Teal</h3>
-                <p>Honouring 192,750+ mapped street trees.</p>
-              </div>
-            </button>
-          </article>
-
-          <article class="shot-card" data-category="dark">
-            <button type="button" class="shot-trigger" data-src="assets/icons/bylaws-indigo-dark.png" data-title="City Bylaws Indigo (Dark)" data-caption="Clean indigo dark badge for the City By-laws reader.">
-              <div class="icon-stage">
-                <img src="assets/icons/bylaws-indigo-dark.png" alt="Bylaws Indigo Dark icon" width="112" height="112" loading="lazy">
-              </div>
-              <div class="shot-meta">
-                <span class="shot-tag">Dark Mode</span>
-                <h3>City Bylaws Indigo</h3>
-                <p>Deep indigo civic reference theme.</p>
-              </div>
-            </button>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- iPhone/iPad + Open Data + Privacy Promise -->
-    <section id="platforms" class="section" aria-labelledby="platforms-heading">
-      <div class="container">
-        <div class="section-header">
-          <p class="section-kicker">Native Craft &amp; Open Data</p>
+        <div class="section-header" style="margin-top:2rem;">
+          <p class="section-kicker">Under the Hood</p>
           <h2 id="platforms-heading">Fast on iPhone &amp; iPad, respectful of public servers</h2>
-          <p class="section-subtitle">
-            Thoughtfully cached locally and at the edge so Forest City feels instant even during peak morning commute or garbage-day checks.
-          </p>
         </div>
 
         <div class="platform-grid">
-          <article class="platform-card reveal-on-scroll">
+          <article class="platform-card">
             <div class="platform-head">
               <span class="platform-badge badge-ios">iOS &amp; iPadOS</span>
               <h3>Built Natively in SwiftUI</h3>
             </div>
             <ul class="check-list" role="list">
-              <li>Adaptive layouts for iPhone, iPad, and Light or Dark Mode</li>
-              <li>24-hour on-device parcel caching for instant repeat property lookups</li>
-              <li>Guided 3-step onboarding with customizable 4-tab bar + 2x2 menu</li>
-              <li>90 alternate Light, Dark, and Multi-Colour Home Screen icons</li>
+              <li>Adaptive iPhone, iPad, and Light/Dark Mode layouts</li>
+              <li>24-hour local property details cache for instant repeat parcel checks</li>
+              <li>On-demand Ward &amp; Council lookup without slowing app launch</li>
             </ul>
           </article>
 
-          <article class="platform-card reveal-on-scroll">
+          <article class="platform-card">
             <div class="platform-head">
               <span class="platform-badge badge-london">Open Municipal Feeds</span>
               <h3>Live London &amp; LTC Sources</h3>
@@ -574,13 +671,12 @@
             <ul class="check-list" role="list">
               <li>City of London GIS &amp; Open Data (<code>maps.london.ca</code> &amp; <code>london.ca</code>)</li>
               <li>Stateless edge-cached LTC GTFS-RT relay with direct fallback to <code>gtfs.ltconline.ca</code></li>
-              <li>Recycle Coach schedule API for Zones A through F calendars</li>
-              <li>Apple MapKit, Wikimedia Commons, and Open-Elevation for trails</li>
+              <li>Recycle Coach API, Apple MapKit, Wikimedia Commons, and Open-Elevation</li>
             </ul>
           </article>
         </div>
 
-        <div class="privacy-banner reveal-on-scroll" aria-labelledby="privacy-heading">
+        <div class="privacy-banner" aria-labelledby="privacy-heading">
           <div class="privacy-icon" aria-hidden="true">
             <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
               <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
@@ -601,9 +697,9 @@
     </section>
 
     <!-- Bottom CTA & Non-Affiliation Disclaimer -->
-    <section class="section section-surface" aria-labelledby="cta-heading">
+    <section class="section" aria-labelledby="cta-heading">
       <div class="container">
-        <div class="cta-box reveal-on-scroll">
+        <div class="cta-box">
           <img src="assets/app-icon-light.png" alt="" width="78" height="78" loading="lazy" class="cta-icon">
           <h2 id="cta-heading">Ready to simplify everyday life in London?</h2>
           <p>
@@ -641,27 +737,6 @@
       </nav>
     </div>
   </footer>
-
-  <!-- Native Lightbox Dialog with light-dismiss & Safari fallback -->
-  <dialog id="icon-lightbox" closedby="any" aria-labelledby="lightbox-title">
-    <div class="lightbox-surface">
-      <div class="lightbox-bar">
-        <div>
-          <h2 id="lightbox-title" class="lightbox-heading">Forest City App Icon</h2>
-          <p id="lightbox-caption" class="lightbox-caption"></p>
-        </div>
-        <button type="button" class="lightbox-close" id="lightbox-close" aria-label="Close icon preview">
-          <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round">
-            <line x1="18" y1="6" x2="6" y2="18"/>
-            <line x1="6" y1="6" x2="18" y2="18"/>
-          </svg>
-        </button>
-      </div>
-      <div class="lightbox-media">
-        <img id="lightbox-img" src="assets/app-icon-light.png" alt="Forest City app icon preview" width="220" height="220">
-      </div>
-    </div>
-  </dialog>
 
   <script src="script.js" defer></script>
 </body>
