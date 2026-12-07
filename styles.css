@@ -322,8 +322,7 @@ a {
 .benefit-card,
 .shot-card,
 .platform-card,
-.story-card,
-.demo-panel {
+.story-card {
   min-width: 0;
 }
 
@@ -559,7 +558,6 @@ a {
 
 .section-header h2,
 .gallery-top h2,
-.demo-header h2,
 .story-card h2,
 .cta-box h2 {
   margin: 0 0 0.65rem;
@@ -679,172 +677,6 @@ a {
   color: var(--ink-muted);
   font-size: 0.95rem;
 }
-
-/* Interactive Tab Customizer Panel (KALEboard Try Strip Style) */
-.demo-panel {
-  background: var(--surface);
-  border: 1.5px solid var(--border-mint);
-  border-radius: var(--radius-lg);
-  padding: clamp(1.5rem, 3.5vw, 2.5rem);
-  box-shadow: var(--shadow-card);
-}
-
-.demo-header {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: flex-end;
-  justify-content: space-between;
-  gap: 1rem;
-  margin-bottom: 1.4rem;
-}
-
-.demo-tip {
-  margin: 0;
-  padding: 0.65rem 1rem;
-  border-radius: var(--radius-sm);
-  background: #eff7f0;
-  border: 1px solid #c5e3c9;
-  font-size: 0.92rem;
-  color: #164428;
-}
-
-.tip-badge {
-  display: inline-block;
-  padding: 0.12rem 0.55rem;
-  margin-right: 0.35rem;
-  border-radius: 999px;
-  background: var(--fc-green);
-  color: #ffffff;
-  font-size: 0.75rem;
-  font-weight: 800;
-  text-transform: uppercase;
-}
-
-.tab-strip {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  justify-content: space-between;
-  gap: 1rem;
-  min-block-size: 84px;
-  padding: 0.9rem 1.1rem;
-  border-radius: var(--radius-md);
-  background: #131c24;
-  color: #ffffff;
-}
-
-.tab-tokens {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 0.55rem;
-  flex: 1 1 280px;
-}
-
-.tab-chip {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.4rem;
-  padding: 0.42rem 0.85rem;
-  border-radius: 12px;
-  background: #223240;
-  border: 1px solid rgba(255, 255, 255, 0.16);
-  font-weight: 700;
-  font-size: 0.92rem;
-}
-
-.tab-chip-locked {
-  background: #1a2835;
-  border-color: rgba(126, 227, 162, 0.35);
-  color: #a6e9be;
-}
-
-.tab-actions {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.5rem;
-}
-
-.tab-actions .btn-ghost {
-  background: rgba(255, 255, 255, 0.1);
-  border-color: rgba(255, 255, 255, 0.22);
-  color: #ffffff;
-}
-
-.tab-actions .btn-ghost:hover {
-  background: rgba(255, 255, 255, 0.18);
-}
-
-.tab-status {
-  min-height: 1.5rem;
-  margin: 0.65rem 0 1rem;
-  font-size: 0.9rem;
-  font-weight: 600;
-  color: var(--fc-green-deep);
-}
-
-.demo-tiles {
-  display: grid;
-  grid-template-columns: repeat(7, minmax(0, 1fr));
-  gap: 0.75rem;
-}
-
-.tab-tile {
-  position: relative;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  gap: 0.35rem;
-  min-block-size: 98px;
-  padding: 0.75rem 0.45rem;
-  border-radius: 18px;
-  border: 2.5px solid transparent;
-  background: #151c22;
-  color: #ffffff;
-  font-family: var(--font-display);
-  cursor: pointer;
-  transition: transform 0.12s ease, box-shadow 0.15s ease, opacity 0.15s ease;
-}
-
-.tab-tile:hover {
-  transform: translateY(-3px);
-  box-shadow: 0 12px 24px rgba(17, 32, 41, 0.2);
-}
-
-.tab-tile:active {
-  transform: scale(0.97);
-}
-
-.tab-tile[aria-pressed="false"] {
-  opacity: 0.72;
-}
-
-.tab-pin-badge {
-  position: absolute;
-  top: 7px;
-  right: 8px;
-  width: 9px;
-  height: 9px;
-  border-radius: 50%;
-  background: transparent;
-}
-
-.tab-tile[aria-pressed="true"] .tab-pin-badge {
-  background: #5fe68e;
-  box-shadow: 0 0 0 2px rgba(255, 255, 255, 0.25);
-}
-
-.tile-emoji { font-size: 1.75rem; line-height: 1; }
-.tile-label { font-size: 0.93rem; font-weight: 600; text-align: center; }
-
-.tile-green { border-color: #23ad59; background: #0f2c1a; }
-.tile-blue { border-color: #2185ef; background: #10243b; }
-.tile-teal { border-color: #1eb4be; background: #0d2b30; }
-.tile-purple { border-color: #9e4bd8; background: #261436; }
-.tile-orange { border-color: #f4660a; background: #331c0b; }
-.tile-pink { border-color: #e44e92; background: #331325; }
-.tile-yellow { border-color: #e6b800; background: #2d260b; }
 
 /* Dark Gallery Section (90 Custom Icons Showcase) */
 .gallery-top {
@@ -1493,10 +1325,6 @@ dialog#icon-lightbox::backdrop {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
-  .demo-tiles {
-    grid-template-columns: repeat(4, minmax(0, 1fr));
-  }
-
   .gallery-grid {
     grid-template-columns: repeat(3, minmax(0, 1fr));
   }
@@ -1541,10 +1369,6 @@ dialog#icon-lightbox::backdrop {
   .benefits-grid,
   .sensory-grid {
     grid-template-columns: minmax(0, 1fr);
-  }
-
-  .demo-tiles {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
   .gallery-grid {
