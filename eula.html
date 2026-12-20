@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>EULA | Forest City App (London, Ontario)</title>
+  <meta name="description" content="End User License Agreement (EULA) for the Forest City iOS, Android, and Web apps.">
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@600;700&amp;family=Inter:wght@400;500;600;700;800&amp;family=JetBrains+Mono:wght@600;700;800&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=Space+Grotesk:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="styles-transit.css">
+  <script>
+    (function(){
+      var saved = localStorage.getItem('fc_marketing_style') || 'transit';
+      document.documentElement.setAttribute('data-theme-style', saved);
+    })();
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="./" class="brand" aria-label="Forest City home">
+        <img src="assets/app-icon-light.png" alt="" width="42" height="42" class="brand-icon">
+        <span class="brand-wordmark">
+          <span class="fc-green">Forest</span> <span class="fc-slate">City</span>
+        </span>
+        <span class="brand-badge">LNDN</span>
+      </a>
+      <nav class="site-nav" aria-label="Primary">
+        <ul class="nav-list">
+          <li><a href="./">Overview</a></li>
+          <li><a href="support.html">Support</a></li>
+          <li><a href="https://doodaddude.github.io/ForestCityapp.privacy/">Privacy</a></li>
+          <li><a href="eula.html" aria-current="page">EULA</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container" style="padding:48px 20px 72px;max-width:820px">
+    <p class="eyebrow">Legal &middot; Last updated December 2026</p>
+    <h1 style="margin:12px 0 8px">End User License Agreement</h1>
+    <p class="hero-lead" style="margin-bottom:28px">By downloading or using Forest City (iOS, Android, or Web), you agree to the terms below.</p>
+
+    <div class="info-card" style="padding:26px;display:flex;flex-direction:column;gap:18px">
+      <section>
+        <h2>1. License Grant</h2>
+        <p>You are granted a limited, non-exclusive, non-transferable, revocable license to use Forest City for personal, non-commercial use on devices you own or control.</p>
+      </section>
+      <section>
+        <h2>2. Independent Community App</h2>
+        <p>Forest City is an independent project by Doodad Dude and is not affiliated with, endorsed by, or sponsored by the City of London or the London Transit Commission (LTC).</p>
+      </section>
+      <section>
+        <h2>3. Public Open Data &amp; Accuracy</h2>
+        <p>Transit positions, curbside schedules, trails, parcels, city trees, and by-laws are pulled from public feeds provided "as is". Always confirm critical details (such as zoning permits, lot surveys, or urgent service alerts) with official City of London sources.</p>
+      </section>
+      <section>
+        <h2>4. Restrictions</h2>
+        <p>You agree not to reverse-engineer, scrape, resell, or redistribute Forest City's source code or curated datasets without written permission.</p>
+      </section>
+      <section>
+        <h2>5. Limitation of Liability</h2>
+        <p>To the maximum extent permitted by law, Forest City and its developer are not liable for missed buses, missed pickups, or indirect damages arising from use of the app.</p>
+      </section>
+      <section>
+        <h2>6. Contact</h2>
+        <p>Questions about this agreement can be emailed to <a href="mailto:dudeofthedoodads@gmail.com">dudeofthedoodads@gmail.com</a>.</p>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="brand-wordmark">
+          <span class="fc-green">Forest</span> <span class="fc-slate">City</span>
+        </span>
+        <p>Independent guide to London, Ontario.</p>
+      </div>
+      <nav aria-label="Footer links">
+        <ul class="footer-links">
+          <li><a href="./">Overview</a></li>
+          <li><a href="support.html">Support</a></li>
+          <li><a href="https://doodaddude.github.io/ForestCityapp.privacy/">Privacy Policy</a></li>
+          <li><a href="eula.html">EULA</a></li>
+        </ul>
+      </nav>
+    </div>
+  </footer>
+
+  <div id="fc-style-switch" aria-label="Switch website design style">
+    <button type="button" data-style="transit">New Style</button>
+    <button type="button" data-style="classic">Classic</button>
+  </div>
+  <script>
+    (function(){
+      var wrap = document.getElementById('fc-style-switch');
+      function sync(){
+        var cur = document.documentElement.getAttribute('data-theme-style') || 'transit';
+        wrap.querySelectorAll('button').forEach(function(b){ b.classList.toggle('active', b.dataset.style === cur); });
+      }
+      wrap.addEventListener('click', function(e){
+        var b = e.target.closest('button[data-style]');
+        if (!b) return;
+        document.documentElement.setAttribute('data-theme-style', b.dataset.style);
+        localStorage.setItem('fc_marketing_style', b.dataset.style);
+        sync();
+      });
+      sync();
+    })();
+  </script>
+</body>
+</html>
