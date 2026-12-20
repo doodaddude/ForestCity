@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme-style="transit">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -18,15 +18,9 @@
   <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@600;700&amp;family=Inter:wght@400;500;600;700;800&amp;family=JetBrains+Mono:wght@600;700;800&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=Space+Grotesk:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;family=JetBrains+Mono:wght@600;700;800&amp;family=Space+Grotesk:wght@600;700&amp;display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
   <link rel="stylesheet" href="styles-transit.css">
-  <script>
-    (function(){
-      var saved = localStorage.getItem('fc_marketing_style') || 'transit';
-      document.documentElement.setAttribute('data-theme-style', saved);
-    })();
-  </script>
 </head>
 <body>
   <a href="#main-heading" class="skip-link visually-hidden">Skip to main content</a>
@@ -293,27 +287,6 @@
     </div>
   </footer>
 
-  <div id="fc-style-switch" aria-label="Switch website design style">
-    <button type="button" data-style="transit">New Style</button>
-    <button type="button" data-style="classic">Classic</button>
-  </div>
-  <script>
-    (function(){
-      var wrap = document.getElementById('fc-style-switch');
-      function sync(){
-        var cur = document.documentElement.getAttribute('data-theme-style') || 'transit';
-        wrap.querySelectorAll('button').forEach(function(b){ b.classList.toggle('active', b.dataset.style === cur); });
-      }
-      wrap.addEventListener('click', function(e){
-        var b = e.target.closest('button[data-style]');
-        if (!b) return;
-        document.documentElement.setAttribute('data-theme-style', b.dataset.style);
-        localStorage.setItem('fc_marketing_style', b.dataset.style);
-        sync();
-      });
-      sync();
-    })();
-  </script>
   <script src="script.js" defer></script>
 </body>
 </html>
